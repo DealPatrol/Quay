@@ -18,32 +18,49 @@ const inter = Inter({
 
 export const metadata: Metadata = {
   metadataBase: new URL(
-    (process.env.NEXT_PUBLIC_SITE_URL || "http://localhost:3000").replace(/\/$/, "")
+    (process.env.NEXT_PUBLIC_SITE_URL || "https://sellonquay.com").replace(/\/$/, "")
   ),
   title: {
-    default: "Quay — Sell digital downloads. Get paid. Deliver instantly.",
+    default: "Sell Digital Downloads Online | Instant Delivery Storefront | Quay",
     template: "%s — Quay",
   },
   description:
-    "Quay (pronounced “key”) is the simple storefront for digital products: secure expiring download links, discount codes, order bumps, affiliates, and analytics.",
+    "Sell digital downloads with Quay: secure expiring HMAC download links, discount codes, order bumps, affiliates, and analytics. Best SendOwl alternative for SVGs, presets, printables. Get paid instantly. Start free.",
+  keywords: "sell digital downloads, digital product storefront, instant download delivery, SendOwl alternative, sell SVGs online, digital downloads store, secure download links, order bumps digital products, affiliate program for digital products, how to sell digital products online",
   openGraph: {
     type: "website",
     siteName: "Quay",
-    title: "Quay — Sell digital downloads. Get paid. Deliver instantly.",
+    title: "Sell Digital Downloads Online | Instant Delivery | Quay",
     description:
-      "The simple storefront for digital products: secure expiring download links, discount codes, order bumps, affiliates, and analytics.",
+      "The simple storefront for digital products: secure expiring download links, discount codes, order bumps, affiliates, and analytics. Start free.",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Quay — Sell digital downloads",
+    title: "Sell Digital Downloads — Quay",
     description: "Get paid. Deliver instantly. Secure expiring download links for digital products.",
   },
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   const pixelId = process.env.NEXT_PUBLIC_META_PIXEL_ID;
+  const schema = {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "Quay",
+    "applicationCategory": "BusinessApplication",
+    "description": "Storefront for selling digital downloads with instant secure delivery, discount codes, order bumps, and affiliates.",
+    "url": "https://sellonquay.com",
+    "offers": {
+      "@type": "Offer",
+      "price": "0",
+      "priceCurrency": "USD"
+    }
+  };
   return (
     <html lang="en" className={`${fraunces.variable} ${inter.variable}`}>
+      <head>
+        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }} />
+      </head>
       <body>
         {pixelId ? <MetaPixel pixelId={pixelId} /> : null}
         {children}
