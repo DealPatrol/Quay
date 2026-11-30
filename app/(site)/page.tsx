@@ -5,13 +5,13 @@ import { store } from "@/lib/store";
 import { money, num } from "@/lib/fmt";
 
 export const metadata = {
-  title: "Quay — Sell digital downloads. Get paid. Deliver instantly.",
+  title: "Sell Digital Downloads Instantly | Quay Storefront - SendOwl Alternative 2026",
   description:
-    "Quay is the simple storefront for digital products: instant secure download links, discount codes, order bumps, affiliate referrals, and seller analytics.",
+    "Best digital product storefront to sell downloads, SVGs, presets, printables. Secure expiring links, order bumps, affiliates, 0% fees on Pro. Free to start. Alabama-based seller tools.",
   openGraph: {
-    title: "Quay — Sell digital downloads. Get paid. Deliver instantly.",
+    title: "Sell Digital Downloads Instantly | Quay - Get Paid Fast",
     description:
-      "Instant secure download links, discount codes, order bumps, affiliates, and analytics — everything a digital seller needs.",
+      "Quay is the simple storefront for digital products: instant secure download links, discount codes, order bumps, affiliate referrals, and seller analytics. No monthly fee to start.",
   },
 };
 
@@ -68,8 +68,12 @@ const TESTIMONIALS = [
 
 const FAQS = [
   {
-    q: "How do I get paid?",
-    a: "Connect Stripe in the dashboard settings and payouts land in your bank account on Stripe's normal schedule. Checkout runs in demo mode (no real charges) until your Stripe keys are set — then buyers pay through Stripe's secure hosted checkout and download links are minted automatically on payment.",
+    q: "How do I get paid with Quay?",
+    a: "Connect Stripe in the dashboard settings and payouts land in your bank account on Stripe's normal schedule. Checkout runs in demo mode (no real charges) until your Stripe keys are set — then buyers pay through Stripe's secure hosted checkout and download links are minted automatically on payment. Ideal for Alabama and US sellers.",
+  },
+  {
+    q: "Is Quay a good SendOwl alternative for selling digital downloads?",
+    a: "Yes. Quay is a modern digital product storefront with expiring secure links, order bumps, affiliates, and 0% platform fees on the Pro plan. Start free with 5% fees. Perfect for creators selling SVGs, presets, printables, and ebooks without monthly fees to begin.",
   },
   {
     q: "What stops buyers from sharing their download link?",
@@ -77,15 +81,19 @@ const FAQS = [
   },
   {
     q: "Can I sell on my own domain?",
-    a: "Yes. Deploy Quay to Vercel, point your domain at it, and your shop, checkout, and download pages all live under your brand.",
+    a: "Yes. Deploy Quay to Vercel, point your domain at it, and your shop, checkout, and download pages all live under your brand. Great for custom domains like sellonquay.com.",
   },
   {
-    q: "What are the fees?",
-    a: "Free plan takes 5% per sale. Starter ($18/mo) drops it to 2%, and Pro ($39/mo) to 0% — you only ever pay Stripe's processing on top.",
+    q: "What are the fees for Quay digital storefront?",
+    a: "Free plan takes 5% per sale. Starter ($18/mo) drops it to 2%, and Pro ($39/mo) to 0% — you only ever pay Stripe's processing on top. No hidden fees for Alabama-based or remote sellers.",
   },
   {
     q: "Do I keep my customer emails?",
     a: "Every order captures the buyer's name and email, stored in your own database. Export anytime. Your list is yours — Quay never markets to your customers.",
+  },
+  {
+    q: "How do I start selling digital products on Quay today?",
+    a: "Sign up free, upload your files (ZIPs, PDFs, SVGs), set prices, and share your product links. First sale can happen the same day. Voice-ready checkout process for easy customer support.",
   },
 ];
 
@@ -111,9 +119,9 @@ export default async function Home() {
               Deliver instantly<span style={{ color: "var(--green)" }}>.</span>
             </h1>
             <p style={{ fontSize: 19, maxWidth: 520, marginTop: 24, color: "var(--ink-soft)" }}>
-              Quay is the storefront for people who sell files, not boxes. Upload
-              your SVGs, presets, and printables — we handle checkout, discount
-              codes, order bumps, and secure delivery links that expire on your terms.
+              Quay is the best storefront for people who sell digital files, not boxes. Upload
+              your SVGs, presets, printables, and ebooks — we handle checkout, discount
+              codes, order bumps, and secure delivery links that expire on your terms. Start free today.
             </p>
             <div style={{ display: "flex", gap: 14, marginTop: 32, flexWrap: "wrap" }}>
               <Link href="/shop" className="btn btn-primary">Browse the demo shop →</Link>
@@ -317,7 +325,7 @@ export default async function Home() {
           </div>
           <div className="card" style={{ marginTop: 48, textAlign: "center", background: "var(--green)", color: "var(--paper)", borderColor: "var(--ink)" }}>
             <h3 className="display" style={{ fontSize: 34, fontWeight: 900 }}>Ready to sell your first file?</h3>
-            <p style={{ opacity: 0.85, margin: "12px 0 24px" }}>Free to start. Your download links are waiting.</p>
+            <p style={{ opacity: 0.85, margin: "12px 0 24px" }}>Free to start. Your download links are waiting. Best for high-intent digital product sellers in 2026.</p>
             <Link href="/shop" className="btn btn-primary">Open the demo shop →</Link>
           </div>
         </div>
