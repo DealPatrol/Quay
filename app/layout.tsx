@@ -25,8 +25,8 @@ export const metadata: Metadata = {
     template: "%s — Quay",
   },
   description:
-    "Sell digital downloads with Quay: secure expiring HMAC download links, discount codes, order bumps, affiliates, and analytics. Best SendOwl alternative for SVGs, presets, printables. Get paid instantly. Start free.",
-  keywords: "sell digital downloads, digital product storefront, instant download delivery, SendOwl alternative, sell SVGs online, digital downloads store, secure download links, order bumps digital products, affiliate program for digital products, how to sell digital products online",
+    "Sell digital downloads online with Quay: secure HMAC expiring download links, discount codes, order bumps, affiliates, analytics. Best SendOwl alternative for SVGs, presets, printables, courses. Get paid instantly via Stripe. Start free no card. Ideal for creators and digital product sellers.",
+  keywords: "sell digital downloads online, digital product storefront, instant download delivery tool, SendOwl alternative, sell SVGs online free, digital downloads store with affiliates, secure download links HMAC, order bumps for digital products, how to sell digital products online 2026, best platform for selling printables",
   openGraph: {
     type: "website",
     siteName: "Quay",
@@ -48,7 +48,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
     "@type": "SoftwareApplication",
     "name": "Quay",
     "applicationCategory": "BusinessApplication",
-    "description": "Storefront for selling digital downloads with instant secure delivery, discount codes, order bumps, and affiliates.",
+    "description": "Storefront for selling digital downloads with instant secure delivery, discount codes, order bumps, and affiliates. Best SendOwl alternative.",
     "url": "https://sellonquay.com",
     "offers": {
       "@type": "Offer",
