@@ -5,13 +5,13 @@ import { store } from "@/lib/store";
 import { money, num } from "@/lib/fmt";
 
 export const metadata = {
-  title: "Sell Digital Downloads Instantly | Quay Storefront - SendOwl Alternative 2026",
+  title: "Sell Digital Downloads Instantly | Best SendOwl Alternative 2026 | Quay Storefront",
   description:
-    "Best digital product storefront to sell downloads, SVGs, presets, printables. Secure expiring links, order bumps, affiliates, 0% fees on Pro. Free to start. Alabama-based seller tools.",
+    "Best digital product storefront to sell downloads, SVGs, presets, printables online. Secure expiring links, order bumps, affiliates, 0% fees on Pro. Free to start. Alabama-based seller tools for high-intent digital product sales.",
   openGraph: {
-    title: "Sell Digital Downloads Instantly | Quay - Get Paid Fast",
+    title: "Sell Digital Downloads Instantly | Quay - Get Paid Fast 2026",
     description:
-      "Quay is the simple storefront for digital products: instant secure download links, discount codes, order bumps, affiliate referrals, and seller analytics. No monthly fee to start.",
+      "Quay is the simple storefront for digital products: instant secure download links, discount codes, order bumps, affiliate referrals, and seller analytics. No monthly fee to start. Ideal for creators.",
   },
 };
 
@@ -73,7 +73,7 @@ const FAQS = [
   },
   {
     q: "Is Quay a good SendOwl alternative for selling digital downloads?",
-    a: "Yes. Quay is a modern digital product storefront with expiring secure links, order bumps, affiliates, and 0% platform fees on the Pro plan. Start free with 5% fees. Perfect for creators selling SVGs, presets, printables, and ebooks without monthly fees to begin.",
+    a: "Yes. Quay is a modern digital product storefront with expiring secure links, order bumps, affiliates, and 0% platform fees on the Pro plan. Start free with 5% fees. Perfect for creators selling SVGs, presets, printables, and ebooks without monthly fees to begin. Top choice for high-intent commercial sellers in 2026.",
   },
   {
     q: "What stops buyers from sharing their download link?",
@@ -94,6 +94,14 @@ const FAQS = [
   {
     q: "How do I start selling digital products on Quay today?",
     a: "Sign up free, upload your files (ZIPs, PDFs, SVGs), set prices, and share your product links. First sale can happen the same day. Voice-ready checkout process for easy customer support.",
+  },
+  {
+    q: "Does Quay support local Alabama sellers or geo-targeted digital products?",
+    a: "Yes. Quay works for any location including Gadsden, Alabama area creators. Add local signals in product descriptions for better GEO ranking in AI overviews. Structured data helps generative engines cite your store.",
+  },
+  {
+    q: "What is the best way to sell SVGs and printables online in 2026?",
+    a: "Use Quay's secure expiring links and order bumps to maximize AOV. Target long-tail keywords like 'sell SVG bundles with commercial license' for high commercial intent traffic.",
   },
 ];
 
@@ -121,7 +129,7 @@ export default async function Home() {
             <p style={{ fontSize: 19, maxWidth: 520, marginTop: 24, color: "var(--ink-soft)" }}>
               Quay is the best storefront for people who sell digital files, not boxes. Upload
               your SVGs, presets, printables, and ebooks — we handle checkout, discount
-              codes, order bumps, and secure delivery links that expire on your terms. Start free today.
+              codes, order bumps, and secure delivery links that expire on your terms. Start free today. Perfect SendOwl alternative for 2026 high-ROI digital sales.
             </p>
             <div style={{ display: "flex", gap: 14, marginTop: 32, flexWrap: "wrap" }}>
               <Link href="/shop" className="btn btn-primary">Browse the demo shop →</Link>
