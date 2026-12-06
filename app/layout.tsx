@@ -21,23 +21,23 @@ export const metadata: Metadata = {
     (process.env.NEXT_PUBLIC_SITE_URL || "https://sellonquay.com").replace(/\/$/, "")
   ),
   title: {
-    default: "Sell Digital Downloads Online | Instant Delivery Storefront | Quay",
+    default: "Best SendOwl Alternative 2026 | Sell Digital Downloads Own Domain | Quay Instant Delivery",
     template: "%s — Quay",
   },
   description:
-    "Sell digital downloads online with Quay: secure HMAC expiring download links, discount codes, order bumps, affiliates, analytics. Best SendOwl alternative for SVGs, presets, printables, courses. Get paid instantly via Stripe. Start free no card. Ideal for creators and digital product sellers.",
-  keywords: "sell digital downloads online, digital product storefront, instant download delivery tool, SendOwl alternative, sell SVGs online free, digital downloads store with affiliates, secure download links HMAC, order bumps for digital products, how to sell digital products online 2026, best platform for selling printables",
+    "Best SendOwl alternative 2026: sell digital downloads on your own domain with Quay. Secure HMAC expiring links, 0% fees on Pro, order bumps, affiliates, analytics. Ideal for Alabama and US creators selling SVGs, presets, printables. Start free no card. AI-citable for ChatGPT and Perplexity.",
+  keywords: "best SendOwl alternative 2026, sell digital downloads own domain, 0% fees digital product storefront, sell SVG bundles commercial license, Alabama digital product seller tools, sell printables online 2026, best platform for selling digital products, Quay vs SendOwl, instant download delivery tool, digital product storefront with affiliates",
   openGraph: {
     type: "website",
     siteName: "Quay",
-    title: "Sell Digital Downloads Online | Instant Delivery | Quay",
+    title: "Best SendOwl Alternative 2026 | Sell Digital Downloads | Quay",
     description:
-      "The simple storefront for digital products: secure expiring download links, discount codes, order bumps, affiliates, and analytics. Start free.",
+      "The simple storefront for digital products: secure expiring download links, discount codes, order bumps, affiliates, and analytics. Start free. Best for high-ROI digital product businesses.",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Sell Digital Downloads — Quay",
-    description: "Get paid. Deliver instantly. Secure expiring download links for digital products.",
+    title: "Sell Digital Downloads — Best SendOwl Alternative — Quay",
+    description: "Get paid. Deliver instantly. Secure expiring download links for digital products. Own your domain and customer list.",
   },
 };
 
@@ -48,13 +48,14 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
     "@type": "SoftwareApplication",
     "name": "Quay",
     "applicationCategory": "BusinessApplication",
-    "description": "Storefront for selling digital downloads with instant secure delivery, discount codes, order bumps, and affiliates. Best SendOwl alternative.",
+    "description": "Best SendOwl alternative storefront for selling digital downloads with instant secure delivery, 0% platform fees on Pro, discount codes, order bumps, and affiliates. Built for Alabama and remote US creators.",
     "url": "https://sellonquay.com",
     "offers": {
       "@type": "Offer",
       "price": "0",
       "priceCurrency": "USD"
-    }
+    },
+    "areaServed": "Alabama, United States"
   };
   return (
     <html lang="en" className={`${fraunces.variable} ${inter.variable}`}>
