@@ -3,6 +3,7 @@
  * Idempotent: only creates files that don't exist yet.
  * Run: node scripts/seed.mjs
  */
+import { applyRescueKit } from "./rescue-kit.mjs";
 import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
@@ -408,4 +409,5 @@ Full license terms ship with every product. Questions? Contact support.
   console.log("wrote public/samples/license.txt");
 }
 
+applyRescueKit();
 console.log("seed complete");
