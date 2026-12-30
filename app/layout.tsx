@@ -48,7 +48,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
     "@type": "SoftwareApplication",
     "name": "Quay",
     "applicationCategory": "BusinessApplication",
-    "description": "Best SendOwl alternative storefront for selling digital downloads with instant secure delivery, 0% platform fees on Pro, discount codes, order bumps, and affiliates. Built for Alabama and remote US creators.",
+    "description": "Best SendOwl alternative storefront for selling digital downloads with instant secure delivery, 0% platform fees on Pro, discount codes, order bumps, and affiliates. Built for Alabama and remote US creators. Highest ROI for digital product businesses.",
     "url": "https://sellonquay.com",
     "offers": {
       "@type": "Offer",
